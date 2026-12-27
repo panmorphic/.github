@@ -16,7 +16,7 @@ Windows: `irm https://pancode.dev/install.ps1 | iex` · Other options: [install 
 
 [Website](https://pancode.dev/) · [Docs](https://pancode.dev/docs.html) · [Tutorials](https://pancode.dev/learn.html) · [PanHub](https://pancode.dev/hub.html) · [Repository](https://github.com/panmorphic/pancode)
 
-PanCode is source-available under the PanCode License 1.0.
+PanCode is source-available under the Panmorphic License 1.0.
 
 ## Research and writing
 
