@@ -24,7 +24,7 @@ PanCode is source-available under the Panmorphic License 1.0.
 |---|---|
 | [PanWrite](https://github.com/panmorphic/panwrite) | Academic writing workflows for coding agents: papers, proposals, posters and presentations, with citation-aware drafting. |
 | [PanCite](https://github.com/panmorphic/pancite) | Search scholarly sources, verify references and export citations with traceable evidence. |
-| [ProtoNeo](https://github.com/panmorphic/protoneo) | Local-first panels of language models that review documents and weigh decisions with auditable evidence. |
+| [PanReview](https://github.com/panmorphic/panreview) | A panel of language models reviews a paper, proposal or thesis on your own machine, and every finding quotes the passage it rests on. |
 
 ## Tools for any coding agent
 
